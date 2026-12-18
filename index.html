@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b2b">
+  <meta name="description" content="ร่วมต้อนรับปีใหม่ด้วยความสุข ความหวัง และการเริ่มต้นสิ่งดี ๆ">
+  <title>Happy New Year | เริ่มต้นปีใหม่ไปด้วยกัน</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> NEW YEAR <span class="brand-year">2027</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+    <nav id="navMenu">
+      <a href="#home">หน้าหลัก</a>
+      <a href="#meaning">ความหมาย</a>
+      <a href="#traditions">ธรรมเนียม</a>
+      <a href="#resolutions">เป้าหมายปีใหม่</a>
+      <a href="#wish">คำอวยพร</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A NEW BEGINNING</p>
+        <h1>HAPPY<br><em>NEW YEAR</em></h1>
+        <p class="hero-year">2027</p>
+        <p class="hero-description">ขอให้ปีใหม่นี้เป็นจุดเริ่มต้นของรอยยิ้ม<br>ความสุข และเรื่องราวดี ๆ ที่กำลังจะเกิดขึ้น</p>
+        <a class="primary-btn" href="#meaning">เริ่มต้นการเดินทาง <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="ภาพตกแต่งดอกไม้ไฟปีใหม่">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-number">2027</div>
+        <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><div class="spark spark-c">✦</div>
+        <div class="hero-caption">CHEERS TO NEW CHAPTERS</div>
+      </div>
+      <a class="scroll-cue" href="#countdown">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="countdown-section section" id="countdown">
+      <div class="section-heading">
+        <p class="eyebrow">THE COUNTDOWN</p>
+        <h2>นับถอยหลังสู่ปีใหม่</h2>
+        <p>อีกไม่นาน เราจะได้เริ่มต้นบทใหม่ของชีวิต</p>
+      </div>
+      <div class="countdown" aria-live="polite">
+        <div class="time-card"><strong id="days">00</strong><span>วัน</span></div>
+        <div class="time-card"><strong id="hours">00</strong><span>ชั่วโมง</span></div>
+        <div class="time-card"><strong id="minutes">00</strong><span>นาที</span></div>
+        <div class="time-card"><strong id="seconds">00</strong><span>วินาที</span></div>
+      </div>
+      <p class="countdown-note" id="countdownNote">นับถอยหลังสู่วันที่ 1 มกราคม 2027</p>
+    </section>
+
+    <section class="section content-section" id="meaning">
+      <div class="section-heading">
+        <p class="eyebrow">A TIME TO REFLECT</p>
+        <h2>ความหมายของวันปีใหม่</h2>
+        <p>วันแห่งการเริ่มต้น ความหวัง และโอกาสในการเปลี่ยนแปลง</p>
+      </div>
+      <div class="meaning-grid">
+        <div class="meaning-image">
+          <div class="image-frame"><div class="image-sun">✧</div><span>01 / NEW BEGINNING</span></div>
+        </div>
+        <div class="meaning-text">
+          <p class="dropcap">วันขึ้นปีใหม่</p>
+          <p>เป็นวันที่เริ่มต้นปีตามปฏิทินปีใหม่ หลายคนใช้ช่วงเวลานี้ทบทวนเรื่องราวที่ผ่านมา ขอบคุณสิ่งดี ๆ ที่เกิดขึ้น และตั้งใจเริ่มต้นสิ่งใหม่ด้วยพลังใจที่เต็มเปี่ยม</p>
+          <p>แม้การเปลี่ยนปีจะเป็นเพียงการเปลี่ยนผ่านของเวลา แต่ก็เป็นโอกาสที่ดีในการให้อภัยตัวเอง เรียนรู้จากประสบการณ์ และก้าวไปข้างหน้าอย่างมีความหวัง</p>
+          <div class="quote-line">“ทุกวันคือโอกาสในการเริ่มต้นใหม่”</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section traditions-section" id="traditions">
+      <div class="section-heading">
+        <p class="eyebrow">CELEBRATE TOGETHER</p>
+        <h2>กิจกรรมยอดนิยมในวันปีใหม่</h2>
+        <p>ช่วงเวลาเล็ก ๆ ที่กลายเป็นความทรงจำแสนพิเศษ</p>
+      </div>
+      <div class="tradition-grid">
+        <article class="tradition-card"><div class="card-number">01</div><div class="card-icon">🎆</div><h3>ชมดอกไม้ไฟ</h3><p>ร่วมชมแสงสีบนท้องฟ้า ต้อนรับปีใหม่ไปพร้อมกับคนสำคัญ</p></article>
+        <article class="tradition-card"><div class="card-number">02</div><div class="card-icon">🎁</div><h3>มอบของขวัญ</h3><p>ส่งต่อความรักและความปรารถนาดีผ่านของขวัญและคำอวยพร</p></article>
+        <article class="tradition-card"><div class="card-number">03</div><div class="card-icon">🙏</div><h3>ทำบุญตักบาตร</h3><p>เริ่มต้นปีด้วยจิตใจที่สงบ ทำความดี และแบ่งปันให้ผู้อื่น</p></article>
+        <article class="tradition-card"><div class="card-number">04</div><div class="card-icon">🥳</div><h3>พบปะครอบครัว</h3><p>ใช้เวลาร่วมกัน พูดคุย และสร้างความทรงจำที่อบอุ่น</p></article>
+      </div>
+    </section>
+
+    <section class="section resolutions-section" id="resolutions">
+      <div class="section-heading">
+        <p class="eyebrow">MAKE IT HAPPEN</p>
+        <h2>เป้าหมายที่อยากทำในปีนี้</h2>
+        <p>ลองเลือกเป้าหมายเล็ก ๆ แล้วค่อย ๆ ลงมือทำ</p>
+      </div>
+      <div class="resolution-panel">
+        <div class="resolution-intro"><span class="big-star">✦</span><h3>My New Year Goals</h3><p>ความสำเร็จเริ่มจากก้าวเล็ก ๆ ในทุกวัน</p><div class="progress-track"><div id="progressBar"></div></div><small id="progressText">ทำสำเร็จแล้ว 0 จาก 5 เป้าหมาย</small></div>
+        <div class="goal-list">
+          <label><input type="checkbox" class="goal-check"><span class="custom-check"></span><span>ดูแลสุขภาพและออกกำลังกายสม่ำเสมอ</span></label>
+          <label><input type="checkbox" class="goal-check"><span class="custom-check"></span><span>ตั้งใจเรียนรู้และพัฒนาตัวเอง</span></label>
+          <label><input type="checkbox" class="goal-check"><span class="custom-check"></span><span>ใช้เวลากับครอบครัวและเพื่อนให้มากขึ้น</span></label>
+          <label><input type="checkbox" class="goal-check"><span class="custom-check"></span><span>เก็บออมเงินและวางแผนการใช้จ่าย</span></label>
+          <label><input type="checkbox" class="goal-check"><span class="custom-check"></span><span>ทำสิ่งดี ๆ และช่วยเหลือผู้อื่น</span></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="wish-section section" id="wish">
+      <div class="wish-stars">✦　✧　✦</div>
+      <p class="eyebrow">A WISH FOR YOU</p>
+      <h2>สวัสดีปีใหม่ 2027</h2>
+      <p class="wish-message">ขอให้ทุกวันเต็มไปด้วยรอยยิ้ม<br>สุขภาพแข็งแรง พบเจอแต่สิ่งดี ๆ<br>และประสบความสำเร็จในทุกสิ่งที่ตั้งใจ</p>
+      <button class="firework-btn" id="celebrateBtn">จุดประกายความสุข ✨</button>
+      <p class="signature">WITH LOVE & BEST WISHES</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span> NEW YEAR 2027</a><p>ขอให้ปีใหม่นี้เป็นปีที่ดีของทุกคน</p><a href="#home" class="back-top">กลับสู่ด้านบน ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
